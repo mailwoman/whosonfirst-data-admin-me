@@ -9,7 +9,19 @@
     "geom:bbox":"19.32931,42.36355,19.32931,42.36355",
     "geom:latitude":42.36355,
     "geom:longitude":19.32931,
+    "gn:admin1_code":"24",
+    "gn:asciiname":"Tuzi",
+    "gn:country_code":"ME",
+    "gn:dem":46,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":12104729,
+    "gn:latitude":42.36355,
+    "gn:longitude":19.32931,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Tuzi",
     "gn:population":12000,
+    "gn:timezone":"Europe/Podgorica",
     "iso:country":"ME",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"GeoNames division 12104729 (Tuzi): a level 1 division.",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12104729"
+        },
+        {
+            "citation":"GeoNames row 12104729: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/12104729"
         }
     ],
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895094835,
-    "wof:lastmodified":1795801287,
+    "wof:lastmodified":1795932872,
     "wof:name":"Tuzi",
     "wof:parent_id":85632667,
     "wof:placetype":"region",
